@@ -24,9 +24,9 @@ export const boards = [
       slack: '@Jeremy',
     },
     bio: `
-    <p>Jeremy Nickurak is a Senior Project Manager and Site Reliability Expert for <a class="text-primary font-bold" href="https://www.dotdashmeredith.com">Dotdash Meredith</a> focused on making the process of stuff going bad go better.</p>
+    <p>Jeremy Nickurak is a software developer at Allegro Associates in Edmonton. with a background in python, site reliability, agile (with a lower-case 'a'), and a focus on making teams more effective and adaptable.</p>
     <p>Jeremy loves staying connected virtually and in person with the growing Edmonton development and technology space, meeting new folks, and telling stories of years of technology going well and poorly.</p>
-    <p>nJeremy is passionate about git, python, and outside of tech, loves playing the ukulele.</p>
+    <p>Jeremy is passionate about git, python, and outside of tech, loves playing the ukulele.</p>
     `,
   },
   {
