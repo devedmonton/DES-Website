@@ -30,6 +30,11 @@ export const companies = [
     description: 'A & H Solutions is an Edmonton-based software development and AI automation company helping businesses build custom web, mobile, and AI based workflow automation solutions.',
   },
   {
+    name: 'Doxa Web Collective',
+    to: 'https://doxawebcollective.ca/',
+    description: 'Doxa Web Collective is an Edmonton web design and AI studio that builds websites for small businesses and nonprofits. It adds search visibility, Google and Meta ads, and automation where each earns its place.',
+  },
+  {
     name: 'Lantern Studios (previously DevFacto)',
     to: 'https://lanternstudios.com/careers/',
     description: 'Lantern Studios offers custom software development and digital solutions, with a focus on delivering intuitive and efficient applications. Developers here work on a variety of software projects, ranging from mobile apps to enterprise systems.',
